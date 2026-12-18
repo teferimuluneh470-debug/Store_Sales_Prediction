@@ -1,0 +1,35 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large dataset files and trained models
+data/raw/*.csv
+data/raw/*.zip
+data/processed/*.csv
+data/processed/*.parquet
+models/*.joblib
+models/*.pkl
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Kaggle datasets in project root
+/train.csv
+/test.csv
+/stores.csv
+/oil.csv
+/holidays_events.csv
+/transactions.csv
+/sample_submission.csv
+
+*.parquet

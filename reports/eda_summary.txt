@@ -1,0 +1,125 @@
+======================================================================
+1. DATASET OVERVIEW & MISSING VALUES
+======================================================================
+train_prepared shape: 3,000,888 rows x 17 columns
+Date range: 2013-01-01 to 2017-08-15
+Unique stores: 54
+Unique product families: 33
+Total missing values in train_prepared: 0
+Total missing values in transactions_clean: 0
+
+Column Data Types:
+id                              int64
+date                   datetime64[us]
+store_nbr                       int16
+family                         string
+sales                         float32
+onpromotion                     int32
+city                           string
+state                          string
+type                           string
+cluster                         int16
+dcoilwtico                    float64
+is_national_holiday              int8
+is_regional_holiday              int8
+is_local_holiday                 int8
+is_event                         int8
+is_holiday                       int8
+is_work_day                      int8
+
+======================================================================
+2. SALES DISTRIBUTION SUMMARY
+======================================================================
+Zero-sales rows: 939,130 (31.30% of all rows)
+Skewness of sales: 7.36
+
+Sales Summary Statistics:
+count    3000888.00
+mean         357.78
+std         1102.00
+min            0.00
+25%            0.00
+50%           11.00
+75%          195.85
+90%          867.00
+99%         5507.00
+max       124717.00
+
+======================================================================
+3. TIME TRENDS (YEARLY, MONTHLY, DAY OF WEEK)
+======================================================================
+Yearly Sales Summary:
+ year  total_sales  avg_daily_row_sales  days
+ 2013  140419008.0               216.48   364
+ 2014  209474240.0               322.94   364
+ 2015  240880080.0               371.36   364
+ 2016  288654528.0               443.79   365
+ 2017  194217056.0               480.12   227
+
+Highest complete month: 2016-12 (total sales = 29,640,288.00)
+Highest average day of week: Sunday (avg = 463.09)
+Lowest average day of week: Thursday (avg = 283.54)
+
+======================================================================
+4. STORE & PRODUCT FAMILY COMPARISON
+======================================================================
+Top 10 Stores by Total Sales:
+ store_nbr      city      state type  cluster  total_sales   avg_sales
+        44     Quito  Pichincha    A        5   62087552.0 1117.250000
+        45     Quito  Pichincha    A       11   54498012.0  980.669983
+        47     Quito  Pichincha    A       14   50948312.0  916.799988
+         3     Quito  Pichincha    D        8   50481908.0  908.409973
+        49     Quito  Pichincha    A       11   43420100.0  781.330017
+        46     Quito  Pichincha    A       14   41896064.0  753.909973
+        48     Quito  Pichincha    A       14   35933132.0  646.599976
+        51 Guayaquil     Guayas    A       17   32911490.0  592.229980
+         8     Quito  Pichincha    D        8   30494284.0  548.729980
+        50    Ambato Tungurahua    A       14   28653020.0  515.599976
+
+Store Type Performance:
+type  store_count  total_sales  avg_sales
+   A            9  353043840.0 705.880005
+   D           18  351083328.0 350.980011
+   B            8  145260640.0 326.739990
+   E            4   59822440.0 269.119995
+   C           15  164434736.0 197.259995
+
+Top 5 Product Families share of total sales: 78.72%
+Top 10 Product Families by Total Sales:
+       family  total_sales   avg_sales  zero_pct
+    GROCERY I  343462720.0 3776.969971  8.060000
+    BEVERAGES  216954464.0 2385.790039  8.060000
+      PRODUCE  122704688.0 1349.349976 28.360001
+     CLEANING   97521288.0 1072.420044  8.060000
+        DAIRY   64487704.0  709.150024  8.060000
+ BREAD/BAKERY   42133944.0  463.339996  8.060000
+      POULTRY   31876004.0  350.529999  8.080000
+        MEATS   31086470.0  341.850006  8.060000
+PERSONAL CARE   24592052.0  270.429993  8.070000
+         DELI   24110324.0  265.140015  8.060000
+
+Bottom 5 Product Families by Total Sales:
+         family  total_sales  avg_sales  zero_pct
+      MAGAZINES     266359.0       2.93 56.540001
+       HARDWARE     103470.0       1.14 47.860001
+HOME APPLIANCES      41601.0       0.46 73.519997
+      BABY CARE      10051.0       0.11 94.129997
+          BOOKS       6438.0       0.07 96.959999
+
+======================================================================
+5. EXTERNAL FACTORS (PROMOTIONS, HOLIDAYS, OIL, TRANSACTIONS)
+======================================================================
+Promotion Impact:
+ has_promo  row_count   avg_sales  median_sales
+     False    2389559  158.250000           3.0
+      True     611329 1137.689941         373.0
+
+Holiday Impact:
+ is_holiday  row_count  avg_sales  median_sales
+          0    2849154 354.279999          11.0
+          1     151734 423.470001          11.0
+
+Daily Correlations with Total Sales:
+- Transactions vs Total Sales: r = 0.677
+- Total Items on Promotion vs Total Sales: r = 0.577
+- Oil Price vs Total Sales: r = -0.630

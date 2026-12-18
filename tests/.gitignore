@@ -1,0 +1,52 @@
+# Python environment
+.venv/
+venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw Kaggle datasets
+data/raw/*.csv
+
+# Large generated data files
+*.parquet
+
+# Large trained model files
+*.joblib
+
+# Local system files
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.vscode/
+*.log
+# Kaggle datasets in project root
+train.csv
+test.csv
+stores.csv
+oil.csv
+holidays_events.csv
+transactions.csv
+sample_submission.csv
+# Kaggle datasets in project root
+/train.csv
+/test.csv
+/stores.csv
+/oil.csv
+/holidays_events.csv
+/transactions.csv
+/sample_submission.csv
+# Kaggle datasets in project root
+/train.csv
+/test.csv
+/stores.csv
+/oil.csv
+/holidays_events.csv
+/transactions.csv
+/sample_submission.csv
+# Generated prediction data
+*.parquet

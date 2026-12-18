@@ -1,0 +1,55 @@
+store_nbr,city,state,type,cluster,total_sales,avg_sales
+44,Quito,Pichincha,A,5,6.208755e+07,1117.2452
+45,Quito,Pichincha,A,11,5.4498012e+07,980.67395
+47,Quito,Pichincha,A,14,5.094831e+07,916.7982
+3,Quito,Pichincha,D,8,5.048191e+07,908.4055
+49,Quito,Pichincha,A,11,4.3420096e+07,781.33044
+46,Quito,Pichincha,A,14,4.1896064e+07,753.906
+48,Quito,Pichincha,A,14,3.5933132e+07,646.605
+51,Guayaquil,Guayas,A,17,3.291149e+07,592.2315
+8,Quito,Pichincha,D,8,3.0494286e+07,548.73474
+50,Ambato,Tungurahua,A,14,2.865302e+07,515.60175
+11,Cayambe,Pichincha,B,6,2.8325558e+07,509.70917
+7,Quito,Pichincha,D,8,2.695205e+07,484.99335
+9,Quito,Pichincha,B,6,2.6409442e+07,475.22928
+6,Quito,Pichincha,D,13,2.518368e+07,453.1721
+24,Guayaquil,Guayas,D,1,2.3767732e+07,427.69257
+2,Quito,Pichincha,D,13,2.1557388e+07,387.91815
+39,Cuenca,Azuay,B,6,2.0252192e+07,364.43158
+37,Cuenca,Azuay,D,2,1.9970636e+07,359.36508
+27,Daule,Guayas,D,1,1.9188022e+07,345.2822
+4,Quito,Pichincha,D,9,1.89097e+07,340.27386
+38,Loja,Loja,D,4,1.886e+07,339.37955
+40,Machala,El Oro,C,3,1.8395758e+07,331.02567
+28,Guayaquil,Guayas,E,10,1.8383154e+07,330.79886
+17,Quito,Pichincha,C,12,1.803097e+07,324.46143
+31,Babahoyo,Los Rios,B,10,1.7746872e+07,319.34918
+34,Guayaquil,Guayas,B,6,1.7090734e+07,307.54218
+43,Esmeraldas,Esmeraldas,E,10,1.6391692e+07,294.96313
+5,Santo Domingo,Santo Domingo de los Tsachilas,D,4,1.5592405e+07,280.58023
+36,Libertad,Guayas,E,10,1.5322431e+07,275.72214
+41,Machala,El Oro,D,4,1.4991039e+07,269.75885
+33,Quevedo,Los Rios,C,3,1.4178501e+07,255.1375
+1,Quito,Pichincha,D,13,1.4145013e+07,254.5349
+18,Quito,Pichincha,B,16,1.3259376e+07,238.59814
+19,Guaranda,Bolivar,C,15,1.304951e+07,234.82167
+20,Quito,Pichincha,B,6,1.2920955e+07,232.50836
+23,Ambato,Tungurahua,D,9,1.1651381e+07,209.6628
+15,Ibarra,Imbabura,C,15,1.145127e+07,206.06186
+25,Salinas,Santa Elena,D,1,1.1420998e+07,205.51714
+14,Riobamba,Chimborazo,C,7,1.1387919e+07,204.92189
+53,Manta,Manabi,D,13,1.1216167e+07,201.83127
+54,El Carmen,Manabi,C,3,1.1057483e+07,198.9758
+16,Santo Domingo,Santo Domingo de los Tsachilas,C,3,1.0986413e+07,197.69691
+12,Latacunga,Cotopaxi,C,15,1.0659218e+07,191.80914
+13,Latacunga,Cotopaxi,C,15,1.0523046e+07,189.35878
+29,Guayaquil,Guayas,E,10,9.725158e+06,175.00104
+10,Quito,Pichincha,C,15,9.613906e+06,172.9991
+21,Santo Domingo,Santo Domingo de los Tsachilas,B,6,9.255506e+06,166.5498
+42,Cuenca,Azuay,D,2,8.945768e+06,160.97618
+26,Guayaquil,Guayas,D,10,7.755122e+06,139.55089
+35,Playas,Guayas,C,3,7.6766795e+06,138.13934
+30,Guayaquil,Guayas,C,3,7.3820735e+06,132.838
+32,Guayaquil,Guayas,C,3,5.951796e+06,107.100624
+22,Puyo,Pastaza,C,7,4.0902018e+06,73.601845
+52,Manta,Manabi,A,11,2.6961698e+06,48.516693
