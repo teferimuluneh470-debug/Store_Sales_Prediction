@@ -33,3 +33,8 @@ Thumbs.db
 /sample_submission.csv
 
 *.parquet
+# Include only the required deployment artifacts
+!deployment_data/
+!deployment_data/*.parquet
+!deployment_data/*.joblib
+!deployment_data/*.json
